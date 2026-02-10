@@ -1,0 +1,52 @@
+{
+  "C001": {
+    "company_name": "OpenAI",
+    "city": "San Francisco",
+    "founded_year": 2015,
+    "focus": "General-purpose LLMs",
+    "employees_k": 1.7,
+    "valuation_billion_usd": 80,
+    "flagship_model": "GPT-4 / GPT-4o",
+    "verdict": "Market Leader"
+  },
+  "C002": {
+    "company_name": "Google DeepMind",
+    "city": "London",
+    "founded_year": 2010,
+    "focus": "Research-driven AI & LLMs",
+    "employees_k": 2.0,
+    "valuation_billion_usd": 100,
+    "flagship_model": "Gemini",
+    "verdict": "Strong Competitor"
+  },
+  "C003": {
+    "company_name": "Anthropic",
+    "city": "San Francisco",
+    "founded_year": 2021,
+    "focus": "Safe & aligned LLMs",
+    "employees_k": 0.7,
+    "valuation_billion_usd": 18,
+    "flagship_model": "Claude",
+    "verdict": "Fast Growing"
+  },
+  "C004": {
+    "company_name": "Meta AI",
+    "city": "Menlo Park",
+    "founded_year": 2013,
+    "focus": "Open-source LLMs",
+    "employees_k": 3.0,
+    "valuation_billion_usd": 900,
+    "flagship_model": "LLaMA",
+    "verdict": "Open-source Leader"
+  },
+  "C005": {
+    "company_name": "Mistral AI",
+    "city": "Paris",
+    "founded_year": 2023,
+    "focus": "Efficient open-weight LLMs",
+    "employees_k": 0.2,
+    "valuation_billion_usd": 6,
+    "flagship_model": "Mistral / Mixtral",
+    "verdict": "Rising Star"
+  }
+}
